@@ -16,11 +16,25 @@
 			}	
 
 			html{
-				background-image: url('/px-c.png');
 				background-color: #592f1b;
-				height: 100%;
-				background-repeat: no-repeat;
-  				background-size: cover;
+				min-height: 100%;
+			}
+
+			body {
+				position: relative;
+				isolation: isolate;
+				min-height: 100vh;
+				margin: 0;
+				background: transparent;
+			}
+
+			body::before {
+				content: '';
+				position: fixed;
+				inset: 0;
+				z-index: -1;
+				background: url('/px-c.png') center / 100% 100% no-repeat;
+				pointer-events: none;
 			}
 		
 

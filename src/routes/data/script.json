@@ -130,54 +130,6 @@
 			"prompt": "Enter a short argument."
 		},
 		{
-			"type": "turn",
-			"speaker": "Prosecution",
-			"role": "prosecution",
-			"prompt": "Enter a short argument."
-		},
-		{
-			"type": "turn",
-			"speaker": "Defense",
-			"role": "defense",
-			"prompt": "Enter a short argument."
-		},
-		{
-			"type": "turn",
-			"speaker": "Prosecution",
-			"role": "prosecution",
-			"prompt": "Enter a short argument."
-		},
-		{
-			"type": "turn",
-			"speaker": "Defense",
-			"role": "defense",
-			"prompt": "Enter a short argument."
-		},
-		{
-			"type": "turn",
-			"speaker": "Prosecution",
-			"role": "prosecution",
-			"prompt": "Enter a short argument."
-		},
-		{
-			"type": "turn",
-			"speaker": "Defense",
-			"role": "defense",
-			"prompt": "Enter a short argument."
-		},
-		{
-			"type": "turn",
-			"speaker": "Prosecution",
-			"role": "prosecution",
-			"prompt": "Enter a short argument."
-		},
-		{
-			"type": "turn",
-			"speaker": "Defense",
-			"role": "defense",
-			"prompt": "Enter a short argument."
-		},
-		{
 			"speaker": "Judge",
 			"paragraphs": ["Now, please give your closing statements."]
 		},
